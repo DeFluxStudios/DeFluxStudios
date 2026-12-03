@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.png" alt="DeFluxStudios — MacroQuest, Glyph, and automation tools" width="100%">
+ <img width="1440" height="720" alt="image" src="https://github.com/user-attachments/assets/5a03dfe0-58b2-4540-b61a-f1503c7cef59" />
 </p>
 
 # DeFluxStudios
@@ -18,3 +18,4 @@ Independent projects and tooling for **MacroQuest**, **Glyph**, and the communit
 - Clear setup guides, changelogs, and release packages
 
 Browse the [repositories](https://github.com/DeFluxStudios?tab=repositories) for other projects and forks. For project-specific questions or bug reports, please use that repository's Issues page.
+
