@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="profile-banner.png" alt="DeFluxStudios — MacroQuest, EverQuest, and automation tools" width="100%">
+  <img src="profile-banner.png" alt="DeFluxStudios — MacroQuest, Glyph, and automation tools" width="100%">
 </p>
 
 # DeFluxStudios
 
-Independent projects and tooling for **MacroQuest**, **EverQuest**, and the communities around them.
+Independent projects and tooling for **MacroQuest**, **Glyph**, and the communities around them.
 
 ## Featured projects
 
@@ -14,7 +14,7 @@ Independent projects and tooling for **MacroQuest**, **EverQuest**, and the comm
 ## Focus
 
 - MacroQuest Lua tools and workflows
-- EverQuest automation and quality-of-life projects
+- Glyph automation and quality-of-life projects
 - Clear setup guides, changelogs, and release packages
 
 Browse the [repositories](https://github.com/DeFluxStudios?tab=repositories) for other projects and forks. For project-specific questions or bug reports, please use that repository's Issues page.
